@@ -1,39 +1,22 @@
 class Solution {
 public:
-    int answer(vector<vector<int>>& matrix, int row, int col, vector<vector<int>>& dp) {
-        if(row == 0) {
-            return matrix[row][col];
-        }
+    int minPathSum(vector<vector<int>>& matrix, int row, int col, int n, vector<vector<int>>& dp) {
+        if(row < 0) return 0;
+        if(col < 0 || col >= n) return INT_MAX;
         if(dp[row][col] != -1e9) return dp[row][col];
-        int lu = INT_MAX, u = INT_MAX, ru = INT_MAX;
-        if(col-1 >= 0) lu = answer(matrix, row-1, col-1, dp);
-        u = answer(matrix, row-1, col, dp);
-        if(col+1 < matrix.size()) ru = answer(matrix, row-1, col+1, dp);
-        return dp[row][col] = matrix[row][col] + min(lu, min(u, ru));
+        int up = minPathSum(matrix, row-1, col, n, dp);
+        int leftUp = minPathSum(matrix, row-1, col-1, n, dp);
+        int rightUp = minPathSum(matrix, row-1, col+1, n, dp);
+        return dp[row][col] = matrix[row][col] + min(leftUp, min(up, rightUp));
     }
     int minFallingPathSum(vector<vector<int>>& matrix) {
-        int size = matrix.size();
-        vector<vector<int>> dp(size, vector<int>(size, -1e9));
-        int ans = INT_MAX;
-        //-------------------Memoization--------------
-        // for(int i = 0; i < size; i++) {
-        //     ans = min(ans, answer(matrix, size-1, i, dp));
-        // }
-        // return ans;
-
-        //--------------------Tabulation--------------
-        for(int i = 0; i < size; i++) {
-            dp[0][i] = matrix[0][i];
+        int m = matrix.size(), n = matrix[0].size();
+        int answer = INT_MAX;
+        vector<vector<int>> dp(m, vector<int>(n, -1e9));
+        for(int i = 0; i < n; i++) {
+            answer = min(answer, minPathSum(matrix, m-1, i, n, dp));
+            dp[m-1][i] = answer;
         }
-        for(int i = 1; i < size; i++) {
-            for(int j = 0; j < size; j++) {
-                int lu = INT_MAX, u = INT_MAX, ru = INT_MAX;
-                if(j-1 >= 0) lu = dp[i-1][j-1];
-                u = dp[i-1][j];
-                if(j+1 < size) ru = dp[i-1][j+1];
-                dp[i][j] = min(lu, min(u, ru)) + matrix[i][j];
-            }
-        }
-        return *min_element(dp[size-1].begin(), dp[size-1].end());
+        return answer;
     }
 };
