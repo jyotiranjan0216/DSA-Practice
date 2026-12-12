@@ -58,6 +58,7 @@
 | [0001-two-sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0001-two-sum) |
 | [0042-trapping-rain-water](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0055-jump-game) |
+| [0063-unique-paths-ii](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0063-unique-paths-ii) |
 | [0120-triangle](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0120-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0152-maximum-product-subarray) |
@@ -120,6 +121,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0063-unique-paths-ii) |
 | [0827-making-a-large-island](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [0931-minimum-falling-path-sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0931-minimum-falling-path-sum) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -136,6 +138,7 @@
 | [0042-trapping-rain-water](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0070-climbing-stairs) |
 | [0120-triangle](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0120-triangle) |
 | [0152-maximum-product-subarray](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0152-maximum-product-subarray) |
