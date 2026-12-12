@@ -7,8 +7,8 @@ public:
         if(dp[row][col1][col2] != INT_MIN) return dp[row][col1][col2];
         if(row == m-1) {
             if(col1 == col2)
-                return dp[row][col1][col2] = grid[row][col1];
-            return dp[row][col1][col2] = grid[row][col1] + grid[row][col2];
+                return grid[row][col1];
+            return grid[row][col1] + grid[row][col2];
         }
         int maxi = INT_MIN;
         for(int i = -1; i <= 1; i++) {
