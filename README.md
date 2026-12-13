@@ -64,6 +64,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0198-house-robber) |
+| [0416-partition-equal-subset-sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0496-next-greater-element-i) |
 | [0721-accounts-merge](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0721-accounts-merge) |
 | [0827-making-a-large-island](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0827-making-a-large-island) |
@@ -148,6 +149,7 @@
 | [0120-triangle](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0120-triangle) |
 | [0152-maximum-product-subarray](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0198-house-robber) |
+| [0416-partition-equal-subset-sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0509-fibonacci-number) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0931-minimum-falling-path-sum) |
@@ -213,4 +215,12 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0055-jump-game) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
