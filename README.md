@@ -16,6 +16,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0127-word-ladder) |
 | [0207-course-schedule](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0547-number-of-provinces) |
@@ -78,6 +79,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0001-two-sum) |
+| [0127-word-ladder](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0496-next-greater-element-i](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0496-next-greater-element-i) |
 | [0721-accounts-merge](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0721-accounts-merge) |
@@ -187,6 +189,7 @@
 ## String
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0127-word-ladder) |
 | [0721-accounts-merge](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0721-accounts-merge) |
 ## Sorting
 |  |
@@ -223,4 +226,8 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
