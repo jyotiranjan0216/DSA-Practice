@@ -21,25 +21,15 @@ public:
                 secondMaxInd = i;
             }
         }
-        if(maxi == secondMax) {
-            if(maxiInd < secondMaxInd) {
-                stones.erase(stones.begin()+secondMaxInd);
-                stones.erase(stones.begin()+maxiInd);
-            }
-            else {
-                stones.erase(stones.begin()+maxiInd);
-                stones.erase(stones.begin()+secondMaxInd);
-            }
+        if(maxiInd < secondMaxInd) {
+            stones.erase(stones.begin()+secondMaxInd);
+            stones.erase(stones.begin()+maxiInd);
         }
         else {
-            if(maxiInd < secondMaxInd) {
-                stones.erase(stones.begin()+secondMaxInd);
-                stones.erase(stones.begin()+maxiInd);
-            }
-            else {
-                stones.erase(stones.begin()+maxiInd);
-                stones.erase(stones.begin()+secondMaxInd);
-            }
+            stones.erase(stones.begin()+maxiInd);
+            stones.erase(stones.begin()+secondMaxInd);
+        }
+        if(maxi != secondMax) {
             stones.push_back(abs(maxi-secondMax));
         }
         return lastStoneWeight(stones);
