@@ -159,6 +159,7 @@
 | [0931-minimum-falling-path-sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0931-minimum-falling-path-sum) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1463-cherry-pickup-ii](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/1463-cherry-pickup-ii) |
+| [1510-stone-game-iv](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/1510-stone-game-iv) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Shortest Path
 |  |
@@ -203,6 +204,7 @@
 | [0062-unique-paths](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0509-fibonacci-number) |
+| [1510-stone-game-iv](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/1510-stone-game-iv) |
 ## Recursion
 |  |
 | ------- |
@@ -232,4 +234,24 @@
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0127-word-ladder) |
+## Minimax
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/1510-stone-game-iv) |
+## Game Theory
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/1510-stone-game-iv) |
+## Nim Game
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/1510-stone-game-iv) |
+## Sprague–Grundy Theorem
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/1510-stone-game-iv) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/1510-stone-game-iv) |
 <!---LeetCode Topics End-->
