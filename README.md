@@ -57,6 +57,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0063-unique-paths-ii) |
@@ -170,6 +171,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0042-trapping-rain-water) |
 ## Stack
 |  |
@@ -197,6 +199,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0015-3sum) |
 | [0721-accounts-merge](https://github.com/jyotiranjan0216/DSA-Practice/tree/master/0721-accounts-merge) |
 ## Math
 |  |
